@@ -14,16 +14,16 @@ You need to create a `zyheaps.xml` file, which is similar to openfl's `project.x
 ```xml
 <project>
     <meta title="ILandes" package="com.sample.ilandes" version="1.0.0" company="Company Name" />
-    <!-- 指定类型 -->
+    <!-- Main app -->
     <app main="Main" path="Export" file="ILandes"/>
-    <!-- 指定资源目录 -->
+    <!-- Assets -->
     <assets path="Assets" rename="assets" />
-    <!-- 指定库 -->
+    <!-- Haxelib -->
     <haxelib name="zyheaps" />
     <haxelib name="heaps" />
-    <!-- 指定源码位置 -->
+    <!-- Sources -->
     <source name="src" />
-    <!-- 安卓配置 -->
+    <!-- Android Config -->
     <define name="NDK_DIR" value="/Users/xxxxxx/Documents/SDK/android-ndk-r18b" />
     <define name="ANDROID_SDK_DIR" value="/Users/xxxxxx/Library/Android/sdk" />
     <define name="NDK_VERSION" value="18.1.5063045" />
