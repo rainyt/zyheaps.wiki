@@ -60,6 +60,13 @@ Then quickly compile with the following commands:
 haxelib run zyheaps build android
 ```
 
+## IOS hashlink
+When compiling IOS, the Xcode project can be compiled by command.
+```shell
+haxelib run zyheaps build ios
+```
+After that, you need to open Xcode and compile in Xcode.
+
 ## Wechat Game
 ```shell
 haxelib run zyheaps build wechat
