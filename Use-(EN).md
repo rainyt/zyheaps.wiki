@@ -67,6 +67,12 @@ haxelib run zyheaps build ios
 ```
 After that, you need to open Xcode and compile in Xcode.
 
+## Mac hashlink
+The current MAC target is the bate version for the time being, and the feasibility is uncertain. Use:
+```shell
+haxelib run zyheaps build mac
+```
+
 ## Wechat Game
 ```shell
 haxelib run zyheaps build wechat
