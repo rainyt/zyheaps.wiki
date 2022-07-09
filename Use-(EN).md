@@ -73,6 +73,16 @@ The current MAC target is the bate version for the time being, and the feasibili
 haxelib run zyheaps build mac
 ```
 
+## Window hashlink
+The target is SDL by default as the default renderer, using:
+```shell
+haxelib run zyheaps build window
+```
+When you need to use DirectX as the renderer, please add in the XML configuration:
+```xml
+<define name="dx"/>
+```
+
 ## Wechat Game
 ```shell
 haxelib run zyheaps build wechat
