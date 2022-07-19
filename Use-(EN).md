@@ -59,6 +59,7 @@ Then quickly compile with the following commands:
 ```shell
 haxelib run zyheaps build android
 ```
+Android-ndk-r18b is recommended for NDK version
 
 ## IOS hashlink
 When compiling IOS, the Xcode project can be compiled by command.
